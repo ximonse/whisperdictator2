@@ -1,0 +1,6 @@
+__pycache__/
+recordings/
+transcriptions/
+ffmpeg.exe
+*.wav
+*.mp3
